@@ -62,7 +62,7 @@ export class RankingsService {
             )
         } catch (error) {
             const message = errorInstance(error)
-            this.logger.error(` error: ${message}`)
+            this.logger.error(` error-process-match: ${message}`)
             throw new RpcException(message)
         }
     }
